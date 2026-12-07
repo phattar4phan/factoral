@@ -373,3 +373,10 @@ thumb
 sketch
 
 # End of https://www.toptal.com/developers/gitignore/api/python,linux,dotenv,nextjs,react,node
+
+# model extension
+.skl
+.pth
+
+# dataset
+dataset/
