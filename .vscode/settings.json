@@ -1,0 +1,11 @@
+{
+  "files.watcherExclude": {
+    "**/env/**": true,
+    "**/dataset/**": true,
+    "**/__pycache__/**": true
+  },
+  "search.exclude": {
+    "**/env/**": true,
+    "**/dataset/**": true
+  }
+}
