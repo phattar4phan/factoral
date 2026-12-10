@@ -32,8 +32,16 @@ let classifierPromise: Promise<LoadedClassifier> | null = null;
 async function loadClassifier(
   onProgress?: (percent: number) => void,
 ): Promise<LoadedClassifier> {
+  // Load Transformers.js from CDN at runtime instead of bundling it:
+  // bundling inlines onnxruntime's 25.6 MiB WASM binary, which exceeds
+  // Cloudflare Workers' 25 MiB per-asset limit. The library resolves
+  // its WASM runtime relative to this CDN location by default.
+  const TRANSFORMERS_CDN =
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js";
   const { AutoModelForSequenceClassification, AutoTokenizer, env } =
-    await import("@huggingface/transformers");
+    (await import(
+      /* webpackIgnore: true */ TRANSFORMERS_CDN
+    )) as typeof import("@huggingface/transformers");
 
   env.allowRemoteModels = true;
   env.allowLocalModels = false;
