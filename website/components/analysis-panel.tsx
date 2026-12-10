@@ -13,8 +13,8 @@ import { Orb } from "@yogesharc/thinking-orbs";
 import { useState } from "react";
 import { GuidanceCard } from "@/components/guidance-card";
 import { ScoreRing } from "@/components/score-ring";
-import { cn } from "@/lib/cn";
-import type { ScanResult } from "@/lib/classifier";
+import { cn } from "@/utils/cn";
+import type { ScanResult } from "@/utils/classifier";
 
 type AnalysisPanelProps = {
   characterCount: number;

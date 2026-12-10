@@ -10,9 +10,9 @@ import type {
 } from "@/components/format-toolbar";
 import { Sidebar } from "@/components/sidebar";
 import { TopBar } from "@/components/top-bar";
-import { classifyText, type ScanResult } from "@/lib/classifier";
+import { classifyText, type ScanResult } from "@/utils/classifier";
 import type { EditorHandle } from "@/components/editor-content";
-import { cn } from "@/lib/cn";
+import { cn } from "@/utils/cn";
 
 type MobileView = "editor" | "analysis";
 

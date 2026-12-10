@@ -1,7 +1,7 @@
 "use client";
 
 import { BookOpenText, CaretDown } from "@phosphor-icons/react";
-import { cn } from "@/lib/cn";
+import { cn } from "@/utils/cn";
 
 type GuidanceCardProps = {
   open: boolean;

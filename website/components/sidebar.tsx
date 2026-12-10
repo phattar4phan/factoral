@@ -2,7 +2,7 @@
 
 import type { Icon } from "@phosphor-icons/react";
 import { GearSix, Plus, X } from "@phosphor-icons/react";
-import { cn } from "@/lib/cn";
+import { cn } from "@/utils/cn";
 
 type NavItem = {
   label: string;
