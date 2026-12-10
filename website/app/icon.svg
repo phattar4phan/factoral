@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Factoral">
+  <title>Factoral</title>
+  <rect width="96" height="96" rx="21" fill="#242424"/>
+  <rect x="29" y="24" width="12" height="48" fill="#f3f3f0"/>
+  <rect x="29" y="24" width="28" height="12" fill="#f3f3f0"/>
+  <rect x="29" y="44" width="25" height="12" fill="#f3f3f0"/>
+  <rect x="62" y="23.5" width="13" height="13" rx="2" fill="#a5dfc6"/>
+</svg>
